@@ -1,0 +1,45 @@
+<!doctype html>
+<!--
+  ファイル名 / File: 404.html
+  概要 / Description: 5garashi.com（www なし）の index.html 以外のパスを開いた人を、同じパスのまま https://www.5garashi.com/ へ移す
+  作成者 / Author: 5garashi.com設計事務所 / 5garashi.com Design Office
+  作成日 / Created: 2026-11-30
+  版 / Version: 1.0.0
+  ライセンス / License: MIT
+  SPDX-License-Identifier: MIT
+-->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5garashi.com</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.5garashi.com/">
+<meta http-equiv="refresh" content="0; url=https://www.5garashi.com/">
+<script>
+  // Keep the path, query, and fragment, then move to the www site.
+  location.replace("https://www.5garashi.com" + location.pathname + location.search + location.hash);
+</script>
+<style>
+  :root{ --paper:#F9EFCB; --ink:#385723; --volt:#B92613; }
+  @media screen and (prefers-color-scheme: dark){
+    :root{ --paper:#1A2212; --ink:#C9C1A5; --volt:#F07B5F; }
+  }
+  html{ background:var(--paper); color:var(--ink); }
+  body{
+    margin:0; padding:24px; line-height:1.7; font-size:16px; font-weight:600;
+    font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif;
+  }
+  a{ color:var(--ink); }
+  :focus-visible{ outline:3px solid var(--volt); outline-offset:3px; }
+  @media (forced-colors: active){ :focus-visible{ outline:3px solid Highlight; } }
+</style>
+</head>
+<body>
+<main>
+  <p>5garashi.com設計事務所のホームページへ移動しています。</p>
+  <p>移動しないときは、<a href="https://www.5garashi.com/">https://www.5garashi.com/</a> を開いてください。</p>
+  <p lang="en">Moving to the 5garashi.com Design Office website. If nothing happens, open <a href="https://www.5garashi.com/">https://www.5garashi.com/</a>.</p>
+</main>
+</body>
+</html>
